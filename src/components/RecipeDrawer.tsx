@@ -87,7 +87,7 @@ export function RecipeDrawer({ open, onClose, recipe, onSave, onDelete }: Props)
 
   return (
     <Drawer open={open} onOpenChange={(o) => !o && onClose()} repositionInputs={false}>
-      <DrawerContent className="bg-zinc-950 border-zinc-800 flex flex-col h-[96dvh] max-h-[96dvh] p-0 rounded-t-xl">
+      <DrawerContent className="bg-zinc-950 border-zinc-800 flex flex-col h-[96dvh] max-h-[96dvh] p-0 rounded-t-xl max-w-2xl mx-auto w-full">
         {/* Header */}
         <div className="flex items-center justify-between px-4 py-3 border-b border-zinc-800 shrink-0">
           <button onClick={onClose} className="text-zinc-500 hover:text-zinc-200 transition-colors p-1">
@@ -114,7 +114,7 @@ export function RecipeDrawer({ open, onClose, recipe, onSave, onDelete }: Props)
         </div>
 
         {/* Scrollable body */}
-        <div className="flex-1 overflow-y-auto">
+        <div className="flex-1 overflow-y-auto scrollbar-none" style={{ scrollbarWidth: 'none' }}>
           {/* Photo placeholder */}
           <div className="relative h-32 w-full bg-zinc-900 flex items-center justify-center overflow-hidden">
             <svg className="absolute inset-0 w-full h-full opacity-20" xmlns="http://www.w3.org/2000/svg">

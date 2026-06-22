@@ -329,7 +329,7 @@ export default function App() {
           <h1 className="text-base font-bold text-zinc-100 font-serif">Culinomicon</h1>
         </div>
 
-        <div className="px-6 py-8 max-w-6xl">
+        <div className="px-6 py-8 max-w-6xl mx-auto w-full">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between mb-8">
             <div>
               <p className="text-xs tracking-widest text-amber-500 uppercase font-semibold mb-1">Browse</p>
